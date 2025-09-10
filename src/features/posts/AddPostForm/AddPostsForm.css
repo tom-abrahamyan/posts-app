@@ -1,0 +1,45 @@
+.addPostSection *{
+  color: black;
+}
+.addPostSection > form > label{
+  color: white;
+}
+.addPostSection{
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.addPostSection > form{
+  display: flex;
+  flex-direction: column;
+}
+
+.addPostSection > form > input, textarea{
+
+  width: 320px;
+  padding: 5px;
+  margin: 10px 0;
+}
+
+
+.addPostSection > form > textarea{
+  height: 70px;
+}
+
+.addPostSection > form > button{
+
+  padding: 20px ;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+#postAuthor{
+
+  margin: 10px 0;
+}
+
